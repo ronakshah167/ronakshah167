@@ -87,6 +87,15 @@
 | **Marketing Team Member** | KJSSE ACM | Promoted Artemis and Aftermath and created sponsor content, including event reels. |
 | **PR Head** | Team Illuminati | Led PR for Quill Quest and secured a sponsor for Trivia Night. |
 
+## Licenses and certifications
+
+| Credential | Issuer | Issued | Credential ID |
+| --- | --- | --- | --- |
+| [**AI Foundations** ↗](https://oaiacademy.credential.net/572e880a-a078-4731-9c5d-20c059f262a1) | OpenAI | Dec 2026 · Expires Jun 2027 | 205005286 |
+| [**Explore AI basics** ↗](https://learn.microsoft.com/en-us/users/ronakshah-5057/achievements/dhgqc36j) | Microsoft | Dec 2026 | — |
+| [**Introduction to Generative AI** ↗](https://www.skills.google/public_profiles/1930bf6e-4f86-466b-a241-5bbed527cd19/badges/30496961) | Google | Dec 2026 | 30496961 |
+| [**Data Fundamentals for AI** (Trailblazer profile) ↗](https://www.salesforce.com/trailblazer/m7alwfvy1zma31lrt6) | Trailhead by Salesforce | Dec 2026 | — |
+
 ## Trophy cabinet
 
 | Competition | Result |
@@ -114,12 +123,6 @@
 <a href="https://github.com/ronakshah167#contribution-activity"><img src="https://streak-stats.demolab.com?user=ronakshah167&amp;theme=dark&amp;ring=FFCC55&amp;fire=F06482&amp;currStreakLabel=FFCC55&amp;border=917045" alt="Ronak Shah’s GitHub contribution streak"></a>
 
 [View contribution activity ↗](https://github.com/ronakshah167#contribution-activity)
-
-## Halftime arcade
-
-[![SIU! Shootout — an animated preview of a football flying into the goal](assets/shootout.gif)](https://ronakshah167.github.io/ronakshah167/)
-
-**[Play SIU! Shootout ↗](https://ronakshah167.github.io/ronakshah167/)** · Seven Cristiano Ronaldo-inspired penalties. Swipe the ball toward the goal and watch the keeper dive. Keyboard controls are available too.
 
 ---
 
