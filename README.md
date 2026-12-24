@@ -42,11 +42,11 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Spotify Pulse</h3>
-      <p><strong>DATA / VISUALISATION</strong></p>
-      <p>An interactive music dashboard for exploring artists, languages, and listening trends.</p>
-      <p><code>React · Recharts · PapaParse</code></p>
-      <p><a href="https://github.com/ronakshah167/Spotifycasestudy">Source ↗</a></p>
+      <h3>Dipti Shah’s Excellence English Classes</h3>
+      <p><strong>WEB / EDUCATION</strong></p>
+      <p>Parents can explore subjects by grade, view board exam results, and send an admission enquiry.</p>
+      <p><code>React · JavaScript · Vite · Vercel</code></p>
+      <p><a href="https://diptishah-s-excellence-english-clas.vercel.app/">Live website ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>CrowdFlow</h3>
